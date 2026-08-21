@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PASSWORD -->
+
+    <div id="lockScreen">
+
+        <div class="box">
+
+            <div class="emoji">🔐</div>
+
+            <h1>A Little Surprise</h1>
+
+            <p>Enter the secret password ❤️</p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+            >
+
+            <button onclick="unlock()">
+                Unlock 💖
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- BIRTHDAY INTRO -->
+
+    <div id="intro">
+
+        <div class="box">
+
+            <div class="emoji">🎂✨</div>
+
+            <h1>Happy Birthday ❤️</h1>
+
+            <p>
+                Someone very special deserves
+                a very special surprise.
+            </p>
+
+            <button onclick="showLetter()">
+                Open Your Surprise 💌
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- LETTER -->
+
+    <div id="letterSection">
+
+        <div class="letterBox">
+
+            <h1>For You ❤️</h1>
+
+            <p>
+                Happy Birthday to someone who means
+                so much to me.
+            </p>
+
+            <p>
+                I hope this little surprise makes
+                you smile today. ✨
+            </p>
+
+            <p>
+                May your birthday be filled with
+                happiness, laughter and beautiful
+                memories.
+            </p>
+
+            <p>
+                Keep smiling and enjoy your special day! ❤️
+            </p>
+
+            <button onclick="showMemories()">
+                See Your Memories 📸
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PHOTOS -->
+
+    <div id="memories">
+
+        <h1>Our Memories ❤️</h1>
+
+        <p>Some beautiful moments to remember ✨</p>
+
+        <div class="photos">
+
+            <div class="photoCard">
+                <img src="photo1.jpg" alt="Memory 1">
+            </div>
+
+            <div class="photoCard">
+                <img src="photo2.jpg" alt="Memory 2">
+            </div>
+
+            <div class="photoCard">
+                <img src="photo3.jpg" alt="Memory 3">
+            </div>
+
+            <div class="photoCard">
+                <img src="photo4.jpg" alt="Memory 4">
+            </div>
+
+        </div>
+
+        <button onclick="showFinal()">
+            One Last Surprise ❤️
+        </button>
+
+    </div>
+
+
+    <!-- FINAL MESSAGE -->
+
+    <div id="final">
+
+        <div class="box">
+
+            <div class="emoji">🎂❤️✨</div>
+
+            <h1>Happy Birthday!</h1>
+
+            <p>
+                May you always have reasons to smile,
+                dreams to chase and beautiful memories
+                to make.
+            </p>
+
+            <p>
+                You are truly special. ❤️
+            </p>
+
+            <div class="heart">
+                ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+  </html>
